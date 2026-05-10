@@ -1,0 +1,5 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`SearchInput - Snapshot matches snapshot 1`] = `null`;
+
+exports[`SearchInput - Snapshot matches snapshot with value 1`] = `null`;
