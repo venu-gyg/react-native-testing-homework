@@ -1,0 +1,23 @@
+appId: com.anonymous.myapp
+---
+# Flow: Add a new lottery and verify it appears in the list
+- launchApp
+
+# Tap the FAB button to navigate to AddLottery screen
+- tapOn:
+    id: "fab-button"
+
+# Fill in the lottery name
+- tapOn: "Lottery Name"
+- inputText: "Test Lottery"
+
+# Fill in the lottery prize
+- tapOn: "Lottery Prize"
+- inputText: "Grand Prize"
+
+# Tap the ADD button to submit the form
+- tapOn: "ADD"
+
+# Verify we navigated back to the Home screen and the lottery appears
+- assertVisible: "Test Lottery"
+- assertVisible: "Grand Prize"
